@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/10000/10000520.png" />
+</head>
+<body>
+  <div class="toggle-wrapper">
+    <label class="switch">
+      <input type="checkbox" id="themeToggle" />
+      <span class="slider"></span>
+    </label>
+    <span class="toggle-label">Dark Mode</span>
+  </div>
+
+  <div class="app-container">
+    <h1>🧠 Smart To-Do List</h1>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="What do you want to do?" />
+      <input type="number" id="reminderInput" placeholder="Remind in (min)" min="1" />
+      <button onclick="addTask()">➕ Add Task</button>
+    </div>
+    <ul id="taskList"></ul>
+    <p class="footer">Your tasks are stored safely in your browser 🔒</p>
+  </div>
+
+  <audio id="reminderSound" src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
